@@ -2,5 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://hayisalanazi.sa/sitemap.xml
-Sitemap: https://hayisalanazi.sa/portfolio/sitemap.xml
 
